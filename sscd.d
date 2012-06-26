@@ -1,0 +1,15 @@
+Gg.o: Gg.cpp Gg.h /usr/X11R6/include/GL/glut.h /usr/X11R6/include/GL/gl.h \
+  /usr/X11R6/include/GL/glext.h /usr/X11R6/include/GL/glu.h
+GgPointShader.o: GgPointShader.cpp GgPointShader.h Gg.h \
+  /usr/X11R6/include/GL/glut.h /usr/X11R6/include/GL/gl.h \
+  /usr/X11R6/include/GL/glext.h /usr/X11R6/include/GL/glu.h
+GgSimpleShader.o: GgSimpleShader.cpp GgSimpleShader.h GgPointShader.h \
+  Gg.h /usr/X11R6/include/GL/glut.h /usr/X11R6/include/GL/gl.h \
+  /usr/X11R6/include/GL/glext.h /usr/X11R6/include/GL/glu.h
+GgTileShader.o: GgTileShader.cpp GgTileShader.h GgSimpleShader.h \
+  GgPointShader.h Gg.h /usr/X11R6/include/GL/glut.h \
+  /usr/X11R6/include/GL/gl.h /usr/X11R6/include/GL/glext.h \
+  /usr/X11R6/include/GL/glu.h
+main.o: main.cpp Gg.h /usr/X11R6/include/GL/glut.h \
+  /usr/X11R6/include/GL/gl.h /usr/X11R6/include/GL/glext.h \
+  /usr/X11R6/include/GL/glu.h GgPointShader.h GgSimpleShader.h
