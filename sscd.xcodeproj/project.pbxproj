@@ -1,0 +1,242 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7D0DB1E51414E3620093BD9B /* GgPointShader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D0DB1C71414E3620093BD9B /* GgPointShader.cpp */; };
+		7D0DB1EC1414E3620093BD9B /* GgSimpleShader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D0DB1D31414E3620093BD9B /* GgSimpleShader.cpp */; };
+		7D0DB1F61414E5380093BD9B /* GgSimpleShader.frag in Resources */ = {isa = PBXBuildFile; fileRef = 7D0DB1F41414E5110093BD9B /* GgSimpleShader.frag */; };
+		7D0DB1F71414E5380093BD9B /* GgSimpleShader.vert in Resources */ = {isa = PBXBuildFile; fileRef = 7D0DB1F51414E5110093BD9B /* GgSimpleShader.vert */; };
+		7D0F7EDD1416465300E49E19 /* GgPointShader.frag in Resources */ = {isa = PBXBuildFile; fileRef = 7D0F7EDB1416464100E49E19 /* GgPointShader.frag */; };
+		7D0F7EDE1416465300E49E19 /* GgPointShader.vert in Resources */ = {isa = PBXBuildFile; fileRef = 7D0F7EDC1416464B00E49E19 /* GgPointShader.vert */; };
+		7D67E3CF1415A2EC00B7D016 /* Gg.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D67E3CE1415A2EC00B7D016 /* Gg.cpp */; };
+		7D7AF85F1222C8CC003A0434 /* opengl.icns in Resources */ = {isa = PBXBuildFile; fileRef = 7D7AF85E1222C8CC003A0434 /* opengl.icns */; };
+		7DB0A3EF13F7AED100C308E8 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7DB0A3EE13F7AED100C308E8 /* main.cpp */; };
+		7DB0A41213F7AF3B00C308E8 /* bunny.obj in Resources */ = {isa = PBXBuildFile; fileRef = 7DB0A3EA13F7AEA600C308E8 /* bunny.obj */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7D0DB1B41414E32F0093BD9B /* Gg.h */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.c.h; path = Gg.h; sourceTree = "<group>"; };
+		7D0DB1C71414E3620093BD9B /* GgPointShader.cpp */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.cpp.cpp; path = GgPointShader.cpp; sourceTree = "<group>"; };
+		7D0DB1C81414E3620093BD9B /* GgPointShader.h */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.c.h; path = GgPointShader.h; sourceTree = "<group>"; };
+		7D0DB1D31414E3620093BD9B /* GgSimpleShader.cpp */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.cpp.cpp; path = GgSimpleShader.cpp; sourceTree = "<group>"; };
+		7D0DB1D41414E3620093BD9B /* GgSimpleShader.h */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.c.h; path = GgSimpleShader.h; sourceTree = "<group>"; };
+		7D0DB1F41414E5110093BD9B /* GgSimpleShader.frag */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.glsl; path = GgSimpleShader.frag; sourceTree = "<group>"; };
+		7D0DB1F51414E5110093BD9B /* GgSimpleShader.vert */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.glsl; path = GgSimpleShader.vert; sourceTree = "<group>"; };
+		7D0F7EDB1416464100E49E19 /* GgPointShader.frag */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.glsl; path = GgPointShader.frag; sourceTree = "<group>"; };
+		7D0F7EDC1416464B00E49E19 /* GgPointShader.vert */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.glsl; path = GgPointShader.vert; sourceTree = "<group>"; };
+		7D1E90EE1123E36C005E6C75 /* sscd.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sscd.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D1E90F11123E36C005E6C75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D67E3CE1415A2EC00B7D016 /* Gg.cpp */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.cpp.cpp; path = Gg.cpp; sourceTree = "<group>"; };
+		7D7AF85E1222C8CC003A0434 /* opengl.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = opengl.icns; sourceTree = "<group>"; };
+		7DB0A3EA13F7AEA600C308E8 /* bunny.obj */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = bunny.obj; sourceTree = "<group>"; };
+		7DB0A3EE13F7AED100C308E8 /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 8; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7D1E90EC1123E36C005E6C75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7D1E90D81123E2F7005E6C75 = {
+			isa = PBXGroup;
+			children = (
+				7DB0A3EE13F7AED100C308E8 /* main.cpp */,
+				7D0DB1B41414E32F0093BD9B /* Gg.h */,
+				7D67E3CE1415A2EC00B7D016 /* Gg.cpp */,
+				7D0DB1C81414E3620093BD9B /* GgPointShader.h */,
+				7D0DB1C71414E3620093BD9B /* GgPointShader.cpp */,
+				7D0DB1D41414E3620093BD9B /* GgSimpleShader.h */,
+				7D0DB1D31414E3620093BD9B /* GgSimpleShader.cpp */,
+				7D0F7EDB1416464100E49E19 /* GgPointShader.frag */,
+				7D0F7EDC1416464B00E49E19 /* GgPointShader.vert */,
+				7D0DB1F41414E5110093BD9B /* GgSimpleShader.frag */,
+				7D0DB1F51414E5110093BD9B /* GgSimpleShader.vert */,
+				7DB0A3EA13F7AEA600C308E8 /* bunny.obj */,
+				7D7AF85E1222C8CC003A0434 /* opengl.icns */,
+				7D1E90F11123E36C005E6C75 /* Info.plist */,
+				7D1E90EF1123E36C005E6C75 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7D1E90EF1123E36C005E6C75 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7D1E90EE1123E36C005E6C75 /* sscd.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7D1E90ED1123E36C005E6C75 /* sscd */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D1E90F41123E36D005E6C75 /* Build configuration list for PBXNativeTarget "sscd" */;
+			buildPhases = (
+				7D1E90EA1123E36C005E6C75 /* Resources */,
+				7D1E90EB1123E36C005E6C75 /* Sources */,
+				7D1E90EC1123E36C005E6C75 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = sscd;
+			productName = sscd;
+			productReference = 7D1E90EE1123E36C005E6C75 /* sscd.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D1E90DA1123E2F7005E6C75 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 7D1E90DD1123E2F7005E6C75 /* Build configuration list for PBXProject "sscd" */;
+			compatibilityVersion = "Xcode 2.4";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+			);
+			mainGroup = 7D1E90D81123E2F7005E6C75;
+			productRefGroup = 7D1E90EF1123E36C005E6C75 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7D1E90ED1123E36C005E6C75 /* sscd */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7D1E90EA1123E36C005E6C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D0F7EDD1416465300E49E19 /* GgPointShader.frag in Resources */,
+				7D0F7EDE1416465300E49E19 /* GgPointShader.vert in Resources */,
+				7D0DB1F61414E5380093BD9B /* GgSimpleShader.frag in Resources */,
+				7D0DB1F71414E5380093BD9B /* GgSimpleShader.vert in Resources */,
+				7DB0A41213F7AF3B00C308E8 /* bunny.obj in Resources */,
+				7D7AF85F1222C8CC003A0434 /* opengl.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7D1E90EB1123E36C005E6C75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DB0A3EF13F7AED100C308E8 /* main.cpp in Sources */,
+				7D0DB1E51414E3620093BD9B /* GgPointShader.cpp in Sources */,
+				7D0DB1EC1414E3620093BD9B /* GgSimpleShader.cpp in Sources */,
+				7D67E3CF1415A2EC00B7D016 /* Gg.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7D1E90DB1123E2F7005E6C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		7D1E90DC1123E2F7005E6C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+			};
+			name = Release;
+		};
+		7D1E90F21123E36D005E6C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(HOME)/Applications";
+				OTHER_LDFLAGS = (
+					"-framework",
+					GLUT,
+					"-framework",
+					OpenGL,
+				);
+				PREBINDING = NO;
+				PRODUCT_NAME = sscd;
+			};
+			name = Debug;
+		};
+		7D1E90F31123E36D005E6C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(HOME)/Applications";
+				OTHER_LDFLAGS = (
+					"-framework",
+					GLUT,
+					"-framework",
+					OpenGL,
+				);
+				PREBINDING = NO;
+				PRODUCT_NAME = sscd;
+				ZERO_LINK = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7D1E90DD1123E2F7005E6C75 /* Build configuration list for PBXProject "sscd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D1E90DB1123E2F7005E6C75 /* Debug */,
+				7D1E90DC1123E2F7005E6C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D1E90F41123E36D005E6C75 /* Build configuration list for PBXNativeTarget "sscd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D1E90F21123E36D005E6C75 /* Debug */,
+				7D1E90F31123E36D005E6C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D1E90DA1123E2F7005E6C75 /* Project object */;
+}
